@@ -13,7 +13,7 @@ export default defineConfig({
         name: 'Appetec',
         short_name: 'Appetec',
         description: 'Appetec Progressive Web App',
-        theme_color: '#12705F',
+        theme_color: '#172643',
         background_color: '#FFFFFF',
         display: 'standalone',
         icons: [

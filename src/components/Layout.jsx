@@ -1,22 +1,23 @@
 import { useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
-import Appetec_logo from '/assets/appetec_logo.png'
+import Appetec_mark from '/assets/app_mark.png'
 export default function Layout({ children }) {
   const location = useLocation()
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   
   return (
-    <div className="min-h-screen bg-gray-100 flex flex-col">
+    <div className="min-h-screen bg-offwhite flex flex-col">
       {/* Header */}
-      <header className="bg-white shadow-sm sticky top-0 z-50">
+      <header className="bg-primary shadow-sm sticky top-0 z-50">
         <nav className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between h-16">
-            <Link to="/" className="flex items-center ">
-              <img 
-                src={Appetec_logo} 
-                alt="Appetec" 
-                className="h-12 w-auto object-cover logo-primary-color"
+          <div className="flex items-center justify-between h-20">
+            <Link to="/" className="flex items-center gap-3">
+              <img
+                src={Appetec_mark}
+                alt=""
+                className="h-9 w-auto object-contain logo-white"
               />
+              <span className="text-3xl font-bold text-white">Appetec</span>
             </Link>
             
             {/* Desktop Navigation */}
@@ -25,8 +26,8 @@ export default function Layout({ children }) {
                 to="/"
                 className={`text-body-medium font-medium transition-colors ${
                   location.pathname === '/' 
-                    ? 'text-primary' 
-                    : 'text-gray-600 hover:text-primary'
+                    ? 'text-camel'
+                    : 'text-white/80 hover:text-camel'
                 }`}
               >
                 Home
@@ -35,8 +36,8 @@ export default function Layout({ children }) {
                 to="/terms"
                 className={`text-body-medium font-medium transition-colors ${
                   location.pathname === '/terms' 
-                    ? 'text-primary' 
-                    : 'text-gray-600 hover:text-primary'
+                    ? 'text-camel'
+                    : 'text-white/80 hover:text-camel'
                 }`}
               >
                 Terms & Conditions
@@ -45,8 +46,8 @@ export default function Layout({ children }) {
                 to="/privacy"
                 className={`text-body-medium font-medium transition-colors ${
                   location.pathname === '/privacy' 
-                    ? 'text-primary' 
-                    : 'text-gray-600 hover:text-primary'
+                    ? 'text-camel'
+                    : 'text-white/80 hover:text-camel'
                 }`}
               >
                 Privacy Policy
@@ -57,7 +58,7 @@ export default function Layout({ children }) {
             <div className="md:hidden">
               <button 
                 onClick={() => setIsMenuOpen(!isMenuOpen)}
-                className="text-gray-600 hover:text-primary transition-colors"
+                className="text-white hover:text-camel transition-colors"
                 aria-label="Toggle menu"
               >
                 {isMenuOpen ? (
@@ -75,15 +76,15 @@ export default function Layout({ children }) {
           
           {/* Mobile menu */}
           {isMenuOpen && (
-            <div className="md:hidden border-t border-gray-200 py-4">
+            <div className="md:hidden border-t border-white/20 py-4">
               <div className="flex flex-col space-y-4">
                 <Link
                   to="/"
                   onClick={() => setIsMenuOpen(false)}
                   className={`text-body-medium font-medium transition-colors px-2 py-2 ${
                     location.pathname === '/' 
-                      ? 'text-primary' 
-                      : 'text-gray-600 hover:text-primary'
+                      ? 'text-camel'
+                      : 'text-white/80 hover:text-camel'
                   }`}
                 >
                   Home
@@ -93,8 +94,8 @@ export default function Layout({ children }) {
                   onClick={() => setIsMenuOpen(false)}
                   className={`text-body-medium font-medium transition-colors px-2 py-2 ${
                     location.pathname === '/terms' 
-                      ? 'text-primary' 
-                      : 'text-gray-600 hover:text-primary'
+                      ? 'text-camel'
+                      : 'text-white/80 hover:text-camel'
                   }`}
                 >
                   Terms & Conditions
@@ -104,8 +105,8 @@ export default function Layout({ children }) {
                   onClick={() => setIsMenuOpen(false)}
                   className={`text-body-medium font-medium transition-colors px-2 py-2 ${
                     location.pathname === '/privacy' 
-                      ? 'text-primary' 
-                      : 'text-gray-600 hover:text-primary'
+                      ? 'text-camel'
+                      : 'text-white/80 hover:text-camel'
                   }`}
                 >
                   Privacy Policy
@@ -122,11 +123,18 @@ export default function Layout({ children }) {
       </main>
 
       {/* Footer */}
-      <footer className="bg-gray-800 text-white py-8 mt-auto">
+      <footer className="bg-primary text-white py-8 mt-auto">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div>
-              <h3 className="text-heading-4 font-bold mb-4">Appetec</h3>
+              <div className="flex items-center gap-3 mb-4">
+                <img
+                  src={Appetec_mark}
+                  alt=""
+                  className="h-8 w-auto object-contain logo-white"
+                />
+                <span className="text-2xl font-bold text-white">Appetec</span>
+              </div>
               <p className="text-body-regular text-gray-300">
                 Your health and wellness companion. Track your nutrition, mood, sleep, and more.
               </p>
@@ -153,7 +161,7 @@ export default function Layout({ children }) {
               </p>
             </div>
           </div>
-          <div className="border-t border-gray-700 mt-8 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div className="border-t border-white/10 mt-8 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
             <p className="text-body-small text-gray-400">
               © {new Date().getFullYear()} Appetec. All rights reserved.
             </p>

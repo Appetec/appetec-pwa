@@ -24,34 +24,35 @@
 }
 
 @layer components {
+  /* Primary CTA — camel brown, matching appetec-app action buttons */
   .btn-primary {
-    @apply bg-primary text-white font-semibold px-6 py-3 rounded-3xl transition-all duration-fast hover:bg-primary-very-dark active:scale-95;
+    @apply bg-camel text-white font-semibold px-6 py-3 rounded-3xl transition-all duration-fast hover:bg-camel-dark active:scale-95;
   }
-  
+
   .btn-secondary {
-    @apply bg-purple text-white font-semibold px-6 py-3 rounded-3xl transition-all duration-fast hover:bg-purple-light active:scale-95;
+    @apply bg-primary text-white font-semibold px-6 py-3 rounded-3xl transition-all duration-fast hover:bg-primary-dark active:scale-95;
   }
-  
+
   .btn-outline {
-    @apply border-2 border-primary text-primary font-semibold px-6 py-3 rounded-3xl transition-all duration-fast hover:bg-primary hover:text-white active:scale-95;
+    @apply border-2 border-camel text-camel font-semibold px-6 py-3 rounded-3xl transition-all duration-fast hover:bg-camel hover:text-white active:scale-95;
   }
-  
+
   .card {
     @apply bg-white rounded-3xl p-6 shadow-md;
   }
-  
+
   .link {
-    @apply text-primary underline font-medium hover:text-primary-very-dark transition-colors;
+    @apply text-camel underline font-medium hover:text-camel-dark transition-colors;
   }
-  
-  .logo-primary-color {
-    /* CSS filter to convert white logo to primary green (#12705F) */
-    filter: brightness(0) saturate(100%) invert(24%) sepia(89%) saturate(1234%) hue-rotate(135deg) brightness(95%) contrast(88%);
+
+  .logo-white {
+    /* Logo asset is white — keep it white for the navy header */
+    filter: brightness(0) invert(1);
   }
-  
+
   .app-store-button {
-    /* Neumorphic style app store button with primary green color */
-    background: linear-gradient(145deg, #083E34, #12705F);
+    /* Camel-brown accent button, matching appetec-app CTAs */
+    background: linear-gradient(145deg, #A87E50, #C39A6C);
     border-radius: 12px;
     box-shadow: 
       8px 8px 16px rgba(0, 0, 0, 0.3),
@@ -69,7 +70,7 @@
       4px 4px 8px rgba(0, 0, 0, 0.25),
       -2px -2px 4px rgba(255, 255, 255, 0.08);
     transform: translateY(2px);
-    background: linear-gradient(145deg, #14705F, #083E34);
+    background: linear-gradient(145deg, #C39A6C, #A87E50);
   }
   
   .app-store-button:active {
