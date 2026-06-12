@@ -15,20 +15,42 @@ export default {
     },
     extend: {
       colors: {
-        // Primary Colors
+        // Primary Colors — Navy Blue (matches appetec-app brand: splash, status bar, icon)
         primary: {
+          DEFAULT: '#172643',
+          dark: '#0C111B',
+          light: '#D6DBE4',
+          'very-light': '#EEF0F4',
+          'very-dark': '#0C111B',
+          muted: '#8B929F',
+        },
+        // Accent — Green (secondary brand accent in appetec-app)
+        green: {
           DEFAULT: '#12705F',
           dark: '#083E34',
           light: '#C5FBC7',
           'very-light': '#C5FCC7',
           'very-dark': '#14705F',
         },
-        // Secondary Colors
+        // Accent — Purple (secondary brand accent in appetec-app)
         purple: {
           DEFAULT: '#3D1D66',
           light: '#BF99D6',
           'disable-light': '#E4D8EE',
         },
+        // Accent — Camel Brown (primary CTA / link accent in appetec-app)
+        camel: {
+          DEFAULT: '#C39A6C',
+          dark: '#A87E50',
+          light: '#E0C9AC',
+        },
+        // Accent — Teal (card borders / selected states in appetec-app)
+        teal: {
+          DEFAULT: '#305554',
+          soft: '#8EB9B6',
+        },
+        // App content background
+        offwhite: '#F5F6F7',
         // Neutral Colors
         gray: {
           DEFAULT: '#B6B6B6',

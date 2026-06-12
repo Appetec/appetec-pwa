@@ -4,18 +4,28 @@
  */
 
 export const Colors = {
-  // Primary Colors
+  // Primary Colors — Navy Blue (appetec-app brand: splash, status bar, app icon)
+  primary: '#172643',
+  primaryDark: '#0C111B',
+  darkNavyBlue: '#172643',
+  darkNavyBlue50: '#8B929F',
+  richBlue: '#0C111B',
+
+  // Accent — Green (secondary brand accent)
   primaryGreen: '#12705F',
   veryDarkGreen: '#14705F',
   darkGreen: '#083E34',
   lightGreen: '#C5FBC7',
   veryLightGreen: '#C5FCC7',
-  
-  // Secondary Colors
+
+  // Accent — Purple (secondary brand accent)
   primaryPurple: '#3D1D66',
   lightPurple: '#BF99D6',
   disableLightPurple: '#E4D8EE',
-  
+
+  // Accent — Camel Brown (secondary text accent)
+  camelBrown: '#C39A6C',
+
   // Neutral Colors
   white: '#FFFFFF',
   black: '#000000',
@@ -30,7 +40,7 @@ export const Colors = {
   veryLightRed: '#FDECEA',
   
   // Admin Colors (from appetec-admin)
-  primary: '#387160',
+  adminPrimary: '#387160',
   primary_2: '#c2f3c7',
   primary_3: '#dbdbdb',
   primary_4: '#3f2a66',
