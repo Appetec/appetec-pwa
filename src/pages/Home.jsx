@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import { Link } from 'react-router-dom';
 
 export default function Home() {
   return (
@@ -44,9 +44,20 @@ export default function Home() {
             <h3 className="text-heading-4 text-primary mb-3">Nutrition Tracking</h3>
             <p className="text-body-regular text-gray-600">
               Log your meals, track nutrients, and monitor your daily intake to maintain a balanced diet.
-              Powered by the <span className="font-semibold text-camel">FatSecret</span> database for accurate
-              nutrition values, with a built-in <span className="font-semibold text-camel">camera meal logging</span> system
-              to capture meals in a snap.
+              Powered by the{" "}
+              <a
+                href="https://platform.fatsecret.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-camel hover:underline"
+              >
+                FatSecret
+              </a>{" "}
+              database for accurate nutrition values, with a built-in{" "}
+              <span className="font-semibold text-camel">
+                camera meal logging
+              </span>{" "}
+              system to capture meals in a snap.
             </p>
           </div>
 
@@ -167,13 +178,13 @@ export default function Home() {
             >
               <div className="flex items-center space-x-3 px-5 py-3">
                 {/* Google Play Icon */}
-                <img 
-                  src="/assets/google-play.png" 
-                  alt="Google Play" 
+                <img
+                  src="/assets/google-play.png"
+                  alt="Google Play"
                   className="w-10 h-10 object-contain flex-shrink-0"
                 />
                 <div className="text-left">
-                  <div className="text-[10px] font-medium opacity-90 leading-tight">GET IT ON</div>
+                  <div className="text-[10px] font-medium opacity-90 leading-tight">Download on the</div>
                   <div className="text-base font-bold leading-tight">Google Play</div>
                 </div>
               </div>
@@ -181,14 +192,15 @@ export default function Home() {
 
             {/* App Store Button */}
             <a
-              href="#"
+              href="https://apps.apple.com/us/app/appetec-health/id6746334015"
               className="app-store-button"
+              target='blank'
             >
               <div className="flex items-center space-x-3 px-5 py-3">
                 {/* App Store Icon */}
-                <img 
-                  src="/assets/apple_white.png" 
-                  alt="App Store" 
+                <img
+                  src="/assets/apple_white.png"
+                  alt="App Store"
                   className="w-10 h-10 object-contain flex-shrink-0"
                 />
                 <div className="text-left">
@@ -201,5 +213,5 @@ export default function Home() {
         </div>
       </section>
     </div>
-  )
+  );
 }

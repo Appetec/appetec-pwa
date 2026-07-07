@@ -15,9 +15,9 @@ export default function Layout({ children }) {
               <img
                 src={Appetec_mark}
                 alt=""
-                className="h-9 w-auto object-contain logo-white"
+                className="h-4 w-auto object-contain logo-white"
               />
-              <span className="text-3xl font-bold text-white">Appetec</span>
+              <span className="text-2xl font-bold text-white">Appetec</span>
             </Link>
             
             {/* Desktop Navigation */}
